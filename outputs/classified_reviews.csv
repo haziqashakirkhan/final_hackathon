@@ -1,0 +1,1201 @@
+review_id,order_id,review_text,category,product_name,city
+1,2522,The casing cracked during normal use.,Product Defect,Blender,Lahore
+2,3299,An accessory was missing.,Order Fulfillment,Air Fryer,Karachi
+3,3104,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+4,1165,Excellent product quality.,Positive Feedback,Lamp,Lahore
+5,2463,The power button is broken.,Product Defect,Kettle,Islamabad
+6,4141,My refund is still pending.,Billing,Headphones,Peshawar
+7,1195,My order arrived three days late.,Delivery,Webcam,Islamabad
+8,1159,The courier never contacted me.,Delivery,Keyboard,Islamabad
+9,4689,I am very satisfied with my purchase.,Positive Feedback,Cooler,Lahore
+10,1313,I am very satisfied with my purchase.,Positive Feedback,Lamp,Peshawar
+11,2533,Tracking stopped updating.,Delivery,Kettle,Peshawar
+12,4101,Great value for money.,Positive Feedback,Headphones,Multan
+13,2822,I am very satisfied with my purchase.,Positive Feedback,Blender,Peshawar
+14,4414,I would definitely purchase again.,Positive Feedback,Keyboard,Multan
+15,1486,The parcel arrived at the wrong address.,Delivery,Webcam,Islamabad
+16,2592,Excellent product quality.,Positive Feedback,Lamp,Peshawar
+17,2254,I received a different colour.,Order Fulfillment,Earbuds,Karachi
+18,4287,The invoice amount is incorrect.,Billing,Fan,Karachi
+19,460,My order arrived three days late.,Delivery,Lamp,Multan
+20,2532,Excellent product quality.,Positive Feedback,Lamp,Karachi
+21,1743,I would definitely purchase again.,Positive Feedback,Earbuds,Lahore
+22,4230,The courier never contacted me.,Delivery,Headphones,Lahore
+23,2483,The courier never contacted me.,Delivery,Mouse,Islamabad
+24,4031,The product keeps switching off.,Product Defect,Lamp,Islamabad
+25,1421,I am very satisfied with my purchase.,Positive Feedback,Speaker,Karachi
+26,4788,The courier never contacted me.,Delivery,Kettle,Peshawar
+27,1980,The product keeps switching off.,Product Defect,Keyboard,Karachi
+28,3892,Everything works perfectly.,Positive Feedback,Webcam,Karachi
+29,2493,Great value for money.,Positive Feedback,Headphones,Islamabad
+30,4841,Excellent product quality.,Positive Feedback,Kettle,Lahore
+31,4556,Excellent product quality.,Positive Feedback,Mouse,Multan
+32,3007,The courier never contacted me.,Delivery,Blender,Lahore
+33,2729,I would definitely purchase again.,Positive Feedback,Keyboard,Islamabad
+34,866,My order arrived three days late.,Delivery,Speaker,Islamabad
+35,3101,Everything works perfectly.,Positive Feedback,Mouse,Lahore
+36,1354,The invoice amount is incorrect.,Billing,Cooler,Multan
+37,3851,Excellent product quality.,Positive Feedback,Cooler,Karachi
+38,3423,The courier never contacted me.,Delivery,Kettle,Peshawar
+39,4977,Excellent product quality.,Positive Feedback,Fan,Karachi
+40,4515,I am very satisfied with my purchase.,Positive Feedback,Lamp,Islamabad
+41,515,It overheats within minutes.,Product Defect,Blender,Multan
+42,4576,Everything works perfectly.,Positive Feedback,Keyboard,Islamabad
+43,2860,Delivery was postponed twice.,Delivery,Earbuds,Peshawar
+44,711,The parcel arrived at the wrong address.,Delivery,Cooler,Karachi
+45,1471,Everything works perfectly.,Positive Feedback,Air Fryer,Islamabad
+46,2180,My discount was not applied.,Billing,Webcam,Karachi
+47,2839,The power button is broken.,Product Defect,Earbuds,Islamabad
+48,3347,My discount was not applied.,Billing,Lamp,Karachi
+49,1842,My order arrived three days late.,Delivery,Mouse,Multan
+50,1751,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Peshawar
+51,4210,My order arrived three days late.,Delivery,Earbuds,Islamabad
+52,4169,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+53,1384,I would definitely purchase again.,Positive Feedback,Air Fryer,Lahore
+54,4316,Excellent product quality.,Positive Feedback,Lamp,Lahore
+55,3558,Excellent product quality.,Positive Feedback,Speaker,Lahore
+56,1246,My discount was not applied.,Billing,Kettle,Karachi
+57,4181,Excellent product quality.,Positive Feedback,Webcam,Multan
+58,4118,I would definitely purchase again.,Positive Feedback,Lamp,Multan
+59,4125,I am very satisfied with my purchase.,Positive Feedback,Lamp,Karachi
+60,2595,Delivery was postponed twice.,Delivery,Lamp,Karachi
+61,2080,Excellent product quality.,Positive Feedback,Air Fryer,Multan
+62,1749,The parcel arrived at the wrong address.,Delivery,Cooler,Karachi
+63,3147,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+64,2829,Everything works perfectly.,Positive Feedback,Speaker,Karachi
+65,4117,Part of my order was missing.,Order Fulfillment,Lamp,Lahore
+66,27,The power button is broken.,Product Defect,Cooler,Multan
+67,915,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Multan
+68,3677,The product keeps switching off.,Product Defect,Blender,Lahore
+69,3950,Delivery was postponed twice.,Delivery,Keyboard,Multan
+70,689,Tracking stopped updating.,Delivery,Blender,Islamabad
+71,3816,Excellent product quality.,Positive Feedback,Fan,Islamabad
+72,3272,I would definitely purchase again.,Positive Feedback,Earbuds,Peshawar
+73,2654,Excellent product quality.,Positive Feedback,Speaker,Karachi
+74,1485,The product stopped working after two days.,Product Defect,Mouse,Lahore
+75,2662,I am very satisfied with my purchase.,Positive Feedback,Mouse,Peshawar
+76,2073,The power button is broken.,Product Defect,Earbuds,Lahore
+77,3123,I was charged twice.,Billing,Kettle,Lahore
+78,1098,Everything works perfectly.,Positive Feedback,Lamp,Islamabad
+79,1915,I was charged an additional fee.,Billing,Keyboard,Karachi
+80,1791,Great value for money.,Positive Feedback,Fan,Multan
+81,3934,I was charged an additional fee.,Billing,Keyboard,Peshawar
+82,3520,I would definitely purchase again.,Positive Feedback,Kettle,Peshawar
+83,4192,The power button is broken.,Product Defect,Speaker,Islamabad
+84,3729,It overheats within minutes.,Product Defect,Blender,Islamabad
+85,3111,Excellent product quality.,Positive Feedback,Cooler,Lahore
+86,767,Everything works perfectly.,Positive Feedback,Webcam,Lahore
+87,3543,The casing cracked during normal use.,Product Defect,Earbuds,Multan
+88,1761,Great value for money.,Positive Feedback,Lamp,Islamabad
+89,2246,I am very satisfied with my purchase.,Positive Feedback,Blender,Peshawar
+90,1788,I would definitely purchase again.,Positive Feedback,Speaker,Islamabad
+91,4463,Great value for money.,Positive Feedback,Air Fryer,Multan
+92,4637,I was charged twice.,Billing,Keyboard,Peshawar
+93,3332,The product stopped working after two days.,Product Defect,Cooler,Multan
+94,4205,Everything works perfectly.,Positive Feedback,Air Fryer,Karachi
+95,520,I am very satisfied with my purchase.,Positive Feedback,Blender,Lahore
+96,360,I would definitely purchase again.,Positive Feedback,Lamp,Multan
+97,869,I am very satisfied with my purchase.,Positive Feedback,Speaker,Peshawar
+98,1301,Part of my order was missing.,Order Fulfillment,Fan,Lahore
+99,1646,I am very satisfied with my purchase.,Positive Feedback,Mouse,Lahore
+100,3023,I received a different colour.,Order Fulfillment,Earbuds,Lahore
+101,2540,The casing cracked during normal use.,Product Defect,Speaker,Karachi
+102,2543,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+103,3248,The courier never contacted me.,Delivery,Kettle,Multan
+104,1558,Excellent product quality.,Positive Feedback,Fan,Islamabad
+105,3832,The power button is broken.,Product Defect,Mouse,Lahore
+106,1805,The product keeps switching off.,Product Defect,Earbuds,Peshawar
+107,2326,The invoice amount is incorrect.,Billing,Kettle,Multan
+108,2474,The box was empty.,Order Fulfillment,Kettle,Karachi
+109,2826,Everything works perfectly.,Positive Feedback,Mouse,Multan
+110,1716,Great value for money.,Positive Feedback,Speaker,Lahore
+111,3888,The courier never contacted me.,Delivery,Blender,Lahore
+112,1137,Excellent product quality.,Positive Feedback,Keyboard,Multan
+113,2406,Delivery was postponed twice.,Delivery,Mouse,Islamabad
+114,2166,The product keeps switching off.,Product Defect,Fan,Lahore
+115,4570,My refund is still pending.,Billing,Kettle,Karachi
+116,3406,Everything works perfectly.,Positive Feedback,Cooler,Islamabad
+117,4206,I received the wrong product.,Order Fulfillment,Blender,Karachi
+118,1643,The casing cracked during normal use.,Product Defect,Kettle,Multan
+119,4321,I was charged an additional fee.,Billing,Fan,Peshawar
+120,1845,Tracking stopped updating.,Delivery,Earbuds,Peshawar
+121,4896,The product stopped working after two days.,Product Defect,Lamp,Multan
+122,3507,An accessory was missing.,Order Fulfillment,Blender,Islamabad
+123,1725,Great value for money.,Positive Feedback,Lamp,Peshawar
+124,1537,Everything works perfectly.,Positive Feedback,Mouse,Multan
+125,459,Excellent product quality.,Positive Feedback,Mouse,Karachi
+126,1629,The product keeps switching off.,Product Defect,Earbuds,Islamabad
+127,4616,Tracking stopped updating.,Delivery,Air Fryer,Islamabad
+128,1166,I received the wrong product.,Order Fulfillment,Cooler,Peshawar
+129,2559,Everything works perfectly.,Positive Feedback,Earbuds,Lahore
+130,4997,The parcel arrived at the wrong address.,Delivery,Fan,Peshawar
+131,218,Everything works perfectly.,Positive Feedback,Fan,Karachi
+132,3474,Excellent product quality.,Positive Feedback,Earbuds,Karachi
+133,3246,Great value for money.,Positive Feedback,Speaker,Lahore
+134,1762,The invoice amount is incorrect.,Billing,Webcam,Multan
+135,530,The box was empty.,Order Fulfillment,Headphones,Multan
+136,58,I am very satisfied with my purchase.,Positive Feedback,Blender,Islamabad
+137,4621,I would definitely purchase again.,Positive Feedback,Blender,Peshawar
+138,3416,Everything works perfectly.,Positive Feedback,Lamp,Multan
+139,2086,Great value for money.,Positive Feedback,Keyboard,Peshawar
+140,168,I am very satisfied with my purchase.,Positive Feedback,Webcam,Multan
+141,4052,Excellent product quality.,Positive Feedback,Speaker,Karachi
+142,4347,Excellent product quality.,Positive Feedback,Earbuds,Islamabad
+143,30,It overheats within minutes.,Product Defect,Keyboard,Islamabad
+144,756,Great value for money.,Positive Feedback,Mouse,Islamabad
+145,175,The invoice amount is incorrect.,Billing,Fan,Karachi
+146,2828,Great value for money.,Positive Feedback,Fan,Lahore
+147,2891,Everything works perfectly.,Positive Feedback,Earbuds,Multan
+148,665,The courier never contacted me.,Delivery,Kettle,Lahore
+149,885,Excellent product quality.,Positive Feedback,Kettle,Lahore
+150,3643,Delivery was postponed twice.,Delivery,Fan,Peshawar
+151,486,I am very satisfied with my purchase.,Positive Feedback,Cooler,Multan
+152,1893,The courier never contacted me.,Delivery,Headphones,Peshawar
+153,1340,I would definitely purchase again.,Positive Feedback,Lamp,Karachi
+154,147,Part of my order was missing.,Order Fulfillment,Speaker,Multan
+155,2858,Great value for money.,Positive Feedback,Headphones,Karachi
+156,1240,Excellent product quality.,Positive Feedback,Fan,Lahore
+157,332,Everything works perfectly.,Positive Feedback,Cooler,Peshawar
+158,2390,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Multan
+159,280,Part of my order was missing.,Order Fulfillment,Fan,Karachi
+160,1382,It overheats within minutes.,Product Defect,Keyboard,Karachi
+161,3557,Excellent product quality.,Positive Feedback,Kettle,Islamabad
+162,1502,Great value for money.,Positive Feedback,Cooler,Multan
+163,2130,Everything works perfectly.,Positive Feedback,Air Fryer,Karachi
+164,2436,The parcel arrived at the wrong address.,Delivery,Fan,Lahore
+165,3616,The product stopped working after two days.,Product Defect,Kettle,Karachi
+166,3977,I would definitely purchase again.,Positive Feedback,Lamp,Peshawar
+167,4976,I received a different colour.,Order Fulfillment,Earbuds,Islamabad
+168,149,Great value for money.,Positive Feedback,Headphones,Karachi
+169,3001,My order arrived three days late.,Delivery,Fan,Multan
+170,2420,Delivery was postponed twice.,Delivery,Fan,Lahore
+171,2206,Great value for money.,Positive Feedback,Cooler,Peshawar
+172,4185,Excellent product quality.,Positive Feedback,Mouse,Peshawar
+173,1220,The casing cracked during normal use.,Product Defect,Blender,Multan
+174,20,I would definitely purchase again.,Positive Feedback,Headphones,Lahore
+175,1984,The product keeps switching off.,Product Defect,Cooler,Peshawar
+176,3096,Excellent product quality.,Positive Feedback,Webcam,Islamabad
+177,1536,Delivery was postponed twice.,Delivery,Earbuds,Lahore
+178,4022,The product keeps switching off.,Product Defect,Blender,Lahore
+179,1278,Great value for money.,Positive Feedback,Air Fryer,Karachi
+180,2039,I would definitely purchase again.,Positive Feedback,Kettle,Islamabad
+181,461,I was charged twice.,Billing,Keyboard,Karachi
+182,4667,My refund is still pending.,Billing,Blender,Karachi
+183,2492,Great value for money.,Positive Feedback,Speaker,Karachi
+184,842,The casing cracked during normal use.,Product Defect,Earbuds,Islamabad
+185,353,Everything works perfectly.,Positive Feedback,Fan,Multan
+186,940,Great value for money.,Positive Feedback,Keyboard,Islamabad
+187,2082,My order arrived three days late.,Delivery,Air Fryer,Karachi
+188,4080,Everything works perfectly.,Positive Feedback,Kettle,Multan
+189,1518,Great value for money.,Positive Feedback,Fan,Islamabad
+190,3153,I am very satisfied with my purchase.,Positive Feedback,Blender,Karachi
+191,3284,I am very satisfied with my purchase.,Positive Feedback,Blender,Karachi
+192,3525,Excellent product quality.,Positive Feedback,Lamp,Karachi
+193,3346,My order arrived three days late.,Delivery,Lamp,Multan
+194,4842,Everything works perfectly.,Positive Feedback,Kettle,Multan
+195,3855,It overheats within minutes.,Product Defect,Headphones,Karachi
+196,1797,Great value for money.,Positive Feedback,Webcam,Peshawar
+197,1709,Great value for money.,Positive Feedback,Blender,Lahore
+198,3615,I am very satisfied with my purchase.,Positive Feedback,Lamp,Lahore
+199,4097,I was charged twice.,Billing,Fan,Multan
+200,333,I am very satisfied with my purchase.,Positive Feedback,Fan,Karachi
+201,1722,I am very satisfied with my purchase.,Positive Feedback,Blender,Karachi
+202,1781,Part of my order was missing.,Order Fulfillment,Lamp,Peshawar
+203,2244,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+204,663,Excellent product quality.,Positive Feedback,Headphones,Multan
+205,4652,Delivery was postponed twice.,Delivery,Keyboard,Karachi
+206,4011,The parcel arrived at the wrong address.,Delivery,Earbuds,Multan
+207,954,Excellent product quality.,Positive Feedback,Earbuds,Islamabad
+208,749,The parcel arrived at the wrong address.,Delivery,Blender,Peshawar
+209,4874,The invoice amount is incorrect.,Billing,Speaker,Multan
+210,4852,Excellent product quality.,Positive Feedback,Speaker,Karachi
+211,1294,I am very satisfied with my purchase.,Positive Feedback,Fan,Islamabad
+212,263,Tracking stopped updating.,Delivery,Speaker,Islamabad
+213,4655,I would definitely purchase again.,Positive Feedback,Mouse,Peshawar
+214,305,It overheats within minutes.,Product Defect,Earbuds,Lahore
+215,3854,Tracking stopped updating.,Delivery,Air Fryer,Karachi
+216,2123,The power button is broken.,Product Defect,Speaker,Lahore
+217,2746,The invoice amount is incorrect.,Billing,Blender,Islamabad
+218,3499,I would definitely purchase again.,Positive Feedback,Webcam,Islamabad
+219,4420,The power button is broken.,Product Defect,Headphones,Lahore
+220,331,I was charged an additional fee.,Billing,Earbuds,Islamabad
+221,105,Great value for money.,Positive Feedback,Air Fryer,Karachi
+222,2920,Everything works perfectly.,Positive Feedback,Headphones,Lahore
+223,3337,I would definitely purchase again.,Positive Feedback,Fan,Multan
+224,3759,The courier never contacted me.,Delivery,Keyboard,Lahore
+225,2700,The courier never contacted me.,Delivery,Blender,Multan
+226,3898,The box was empty.,Order Fulfillment,Kettle,Lahore
+227,3375,I received a different colour.,Order Fulfillment,Air Fryer,Multan
+228,3636,Everything works perfectly.,Positive Feedback,Fan,Lahore
+229,1920,My order arrived three days late.,Delivery,Lamp,Peshawar
+230,3471,The casing cracked during normal use.,Product Defect,Earbuds,Multan
+231,3981,My order arrived three days late.,Delivery,Blender,Karachi
+232,1612,Everything works perfectly.,Positive Feedback,Cooler,Karachi
+233,38,I would definitely purchase again.,Positive Feedback,Air Fryer,Multan
+234,807,Great value for money.,Positive Feedback,Speaker,Lahore
+235,4600,My order arrived three days late.,Delivery,Headphones,Islamabad
+236,2512,I would definitely purchase again.,Positive Feedback,Headphones,Lahore
+237,122,Delivery was postponed twice.,Delivery,Keyboard,Lahore
+238,3476,Tracking stopped updating.,Delivery,Keyboard,Lahore
+239,491,Great value for money.,Positive Feedback,Cooler,Lahore
+240,2372,The product stopped working after two days.,Product Defect,Earbuds,Lahore
+241,198,I would definitely purchase again.,Positive Feedback,Cooler,Karachi
+242,4284,I am very satisfied with my purchase.,Positive Feedback,Kettle,Islamabad
+243,4835,The parcel arrived at the wrong address.,Delivery,Keyboard,Islamabad
+244,4906,Great value for money.,Positive Feedback,Fan,Multan
+245,523,It overheats within minutes.,Product Defect,Mouse,Lahore
+246,1005,Everything works perfectly.,Positive Feedback,Lamp,Karachi
+247,3259,The casing cracked during normal use.,Product Defect,Kettle,Islamabad
+248,3442,Great value for money.,Positive Feedback,Cooler,Multan
+249,587,I am very satisfied with my purchase.,Positive Feedback,Kettle,Multan
+250,4682,The product keeps switching off.,Product Defect,Webcam,Karachi
+251,2773,I would definitely purchase again.,Positive Feedback,Earbuds,Peshawar
+252,2725,Everything works perfectly.,Positive Feedback,Mouse,Lahore
+253,134,Excellent product quality.,Positive Feedback,Fan,Karachi
+254,3549,I would definitely purchase again.,Positive Feedback,Webcam,Karachi
+255,1233,I am very satisfied with my purchase.,Positive Feedback,Mouse,Peshawar
+256,2438,The power button is broken.,Product Defect,Earbuds,Lahore
+257,3865,I was charged twice.,Billing,Speaker,Karachi
+258,3460,The parcel arrived at the wrong address.,Delivery,Headphones,Peshawar
+259,1824,I would definitely purchase again.,Positive Feedback,Webcam,Multan
+260,4240,I am very satisfied with my purchase.,Positive Feedback,Speaker,Karachi
+261,1671,Part of my order was missing.,Order Fulfillment,Headphones,Karachi
+262,2480,Excellent product quality.,Positive Feedback,Cooler,Lahore
+263,1114,Everything works perfectly.,Positive Feedback,Speaker,Karachi
+264,1043,I received the wrong product.,Order Fulfillment,Fan,Peshawar
+265,161,Delivery was postponed twice.,Delivery,Speaker,Peshawar
+266,2895,My refund is still pending.,Billing,Lamp,Islamabad
+267,193,I am very satisfied with my purchase.,Positive Feedback,Mouse,Karachi
+268,4524,Great value for money.,Positive Feedback,Cooler,Islamabad
+269,2640,Everything works perfectly.,Positive Feedback,Headphones,Karachi
+270,51,I was charged an additional fee.,Billing,Cooler,Karachi
+271,2520,My order arrived three days late.,Delivery,Webcam,Karachi
+272,346,Excellent product quality.,Positive Feedback,Mouse,Multan
+273,1268,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Karachi
+274,321,Everything works perfectly.,Positive Feedback,Mouse,Islamabad
+275,4112,The parcel arrived at the wrong address.,Delivery,Kettle,Peshawar
+276,2517,Excellent product quality.,Positive Feedback,Lamp,Islamabad
+277,4891,I am very satisfied with my purchase.,Positive Feedback,Blender,Islamabad
+278,3544,Excellent product quality.,Positive Feedback,Fan,Islamabad
+279,1202,I was charged an additional fee.,Billing,Earbuds,Lahore
+280,2761,Everything works perfectly.,Positive Feedback,Earbuds,Multan
+281,4854,Everything works perfectly.,Positive Feedback,Speaker,Peshawar
+282,2989,I would definitely purchase again.,Positive Feedback,Mouse,Peshawar
+283,1182,The product stopped working after two days.,Product Defect,Fan,Peshawar
+284,166,Excellent product quality.,Positive Feedback,Mouse,Islamabad
+285,2443,I would definitely purchase again.,Positive Feedback,Air Fryer,Karachi
+286,3092,The casing cracked during normal use.,Product Defect,Speaker,Islamabad
+287,2265,The power button is broken.,Product Defect,Cooler,Multan
+288,4915,Everything works perfectly.,Positive Feedback,Kettle,Karachi
+289,3151,Great value for money.,Positive Feedback,Air Fryer,Islamabad
+290,2740,Everything works perfectly.,Positive Feedback,Cooler,Karachi
+291,3772,I am very satisfied with my purchase.,Positive Feedback,Fan,Multan
+292,2986,Great value for money.,Positive Feedback,Mouse,Lahore
+293,4930,Delivery was postponed twice.,Delivery,Mouse,Islamabad
+294,541,Great value for money.,Positive Feedback,Mouse,Multan
+295,892,Everything works perfectly.,Positive Feedback,Webcam,Lahore
+296,648,My refund is still pending.,Billing,Headphones,Karachi
+297,2996,I received a different colour.,Order Fulfillment,Cooler,Lahore
+298,4887,The invoice amount is incorrect.,Billing,Blender,Karachi
+299,1357,The parcel arrived at the wrong address.,Delivery,Air Fryer,Multan
+300,603,I would definitely purchase again.,Positive Feedback,Speaker,Multan
+301,389,The parcel arrived at the wrong address.,Delivery,Lamp,Islamabad
+302,2447,The product keeps switching off.,Product Defect,Headphones,Lahore
+303,2505,Excellent product quality.,Positive Feedback,Blender,Karachi
+304,1674,Excellent product quality.,Positive Feedback,Keyboard,Islamabad
+305,22,It overheats within minutes.,Product Defect,Lamp,Peshawar
+306,1282,I am very satisfied with my purchase.,Positive Feedback,Kettle,Peshawar
+307,1345,Delivery was postponed twice.,Delivery,Blender,Lahore
+308,946,Everything works perfectly.,Positive Feedback,Blender,Peshawar
+309,4912,I am very satisfied with my purchase.,Positive Feedback,Kettle,Islamabad
+310,2805,The courier never contacted me.,Delivery,Mouse,Karachi
+311,3904,Everything works perfectly.,Positive Feedback,Lamp,Multan
+312,3988,Great value for money.,Positive Feedback,Air Fryer,Multan
+313,4496,The invoice amount is incorrect.,Billing,Keyboard,Peshawar
+314,2675,I am very satisfied with my purchase.,Positive Feedback,Lamp,Karachi
+315,2416,The casing cracked during normal use.,Product Defect,Headphones,Multan
+316,3281,Excellent product quality.,Positive Feedback,Kettle,Karachi
+317,3237,Everything works perfectly.,Positive Feedback,Cooler,Lahore
+318,324,Great value for money.,Positive Feedback,Mouse,Islamabad
+319,4679,Excellent product quality.,Positive Feedback,Cooler,Multan
+320,1913,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Multan
+321,81,My discount was not applied.,Billing,Cooler,Lahore
+322,1055,I am very satisfied with my purchase.,Positive Feedback,Cooler,Karachi
+323,1038,Great value for money.,Positive Feedback,Air Fryer,Peshawar
+324,3080,Everything works perfectly.,Positive Feedback,Keyboard,Peshawar
+325,2982,An accessory was missing.,Order Fulfillment,Headphones,Lahore
+326,3825,I was charged an additional fee.,Billing,Cooler,Multan
+327,983,The casing cracked during normal use.,Product Defect,Fan,Lahore
+328,3671,Excellent product quality.,Positive Feedback,Fan,Lahore
+329,1834,Tracking stopped updating.,Delivery,Blender,Peshawar
+330,3973,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Multan
+331,724,I received a different colour.,Order Fulfillment,Headphones,Islamabad
+332,4482,I am very satisfied with my purchase.,Positive Feedback,Kettle,Lahore
+333,2170,The product keeps switching off.,Product Defect,Lamp,Multan
+334,4819,The power button is broken.,Product Defect,Earbuds,Islamabad
+335,70,I am very satisfied with my purchase.,Positive Feedback,Lamp,Lahore
+336,2333,Tracking stopped updating.,Delivery,Mouse,Multan
+337,4067,I am very satisfied with my purchase.,Positive Feedback,Headphones,Peshawar
+338,877,I would definitely purchase again.,Positive Feedback,Keyboard,Lahore
+339,356,The power button is broken.,Product Defect,Mouse,Peshawar
+340,1658,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Islamabad
+341,797,My refund is still pending.,Billing,Earbuds,Multan
+342,3086,The casing cracked during normal use.,Product Defect,Kettle,Multan
+343,3367,The product stopped working after two days.,Product Defect,Blender,Islamabad
+344,2379,The power button is broken.,Product Defect,Headphones,Karachi
+345,475,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+346,4166,The parcel arrived at the wrong address.,Delivery,Kettle,Karachi
+347,1567,My refund is still pending.,Billing,Air Fryer,Karachi
+348,235,The product stopped working after two days.,Product Defect,Lamp,Multan
+349,4036,The product keeps switching off.,Product Defect,Blender,Multan
+350,4407,The courier never contacted me.,Delivery,Keyboard,Islamabad
+351,1160,The power button is broken.,Product Defect,Kettle,Peshawar
+352,2964,I would definitely purchase again.,Positive Feedback,Air Fryer,Lahore
+353,2336,I would definitely purchase again.,Positive Feedback,Headphones,Peshawar
+354,3274,It overheats within minutes.,Product Defect,Cooler,Karachi
+355,1542,I received the wrong product.,Order Fulfillment,Kettle,Multan
+356,215,Delivery was postponed twice.,Delivery,Headphones,Peshawar
+357,1951,Excellent product quality.,Positive Feedback,Keyboard,Karachi
+358,4405,The power button is broken.,Product Defect,Keyboard,Multan
+359,2462,Part of my order was missing.,Order Fulfillment,Webcam,Karachi
+360,1450,Great value for money.,Positive Feedback,Mouse,Peshawar
+361,1295,Excellent product quality.,Positive Feedback,Speaker,Peshawar
+362,740,Everything works perfectly.,Positive Feedback,Air Fryer,Peshawar
+363,3361,Everything works perfectly.,Positive Feedback,Mouse,Peshawar
+364,4161,Everything works perfectly.,Positive Feedback,Webcam,Peshawar
+365,1547,The invoice amount is incorrect.,Billing,Keyboard,Multan
+366,2602,My refund is still pending.,Billing,Blender,Islamabad
+367,3781,Delivery was postponed twice.,Delivery,Mouse,Lahore
+368,108,I would definitely purchase again.,Positive Feedback,Speaker,Lahore
+369,156,Everything works perfectly.,Positive Feedback,Cooler,Multan
+370,2753,I am very satisfied with my purchase.,Positive Feedback,Cooler,Multan
+371,4454,I received the wrong product.,Order Fulfillment,Air Fryer,Islamabad
+372,1786,My refund is still pending.,Billing,Mouse,Multan
+373,2550,Everything works perfectly.,Positive Feedback,Keyboard,Islamabad
+374,920,The casing cracked during normal use.,Product Defect,Headphones,Peshawar
+375,1177,Part of my order was missing.,Order Fulfillment,Headphones,Lahore
+376,1892,My refund is still pending.,Billing,Headphones,Karachi
+377,3943,The power button is broken.,Product Defect,Earbuds,Lahore
+378,765,I would definitely purchase again.,Positive Feedback,Air Fryer,Karachi
+379,4121,The casing cracked during normal use.,Product Defect,Headphones,Multan
+380,1039,The parcel arrived at the wrong address.,Delivery,Air Fryer,Lahore
+381,560,I would definitely purchase again.,Positive Feedback,Kettle,Islamabad
+382,1605,I would definitely purchase again.,Positive Feedback,Speaker,Multan
+383,1152,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Karachi
+384,891,Tracking stopped updating.,Delivery,Lamp,Peshawar
+385,4239,The courier never contacted me.,Delivery,Kettle,Peshawar
+386,3597,The parcel arrived at the wrong address.,Delivery,Keyboard,Multan
+387,508,Part of my order was missing.,Order Fulfillment,Blender,Lahore
+388,4770,Everything works perfectly.,Positive Feedback,Kettle,Peshawar
+389,4087,Great value for money.,Positive Feedback,Cooler,Multan
+390,1853,Excellent product quality.,Positive Feedback,Webcam,Peshawar
+391,3863,My order arrived three days late.,Delivery,Mouse,Lahore
+392,167,I received a different colour.,Order Fulfillment,Mouse,Karachi
+393,2604,I would definitely purchase again.,Positive Feedback,Mouse,Islamabad
+394,2323,I received the wrong product.,Order Fulfillment,Blender,Islamabad
+395,1552,I received a different colour.,Order Fulfillment,Cooler,Peshawar
+396,890,It overheats within minutes.,Product Defect,Air Fryer,Karachi
+397,3970,Everything works perfectly.,Positive Feedback,Keyboard,Peshawar
+398,4938,Tracking stopped updating.,Delivery,Keyboard,Lahore
+399,222,I would definitely purchase again.,Positive Feedback,Lamp,Multan
+400,622,Everything works perfectly.,Positive Feedback,Webcam,Islamabad
+401,4219,The casing cracked during normal use.,Product Defect,Mouse,Peshawar
+402,264,I would definitely purchase again.,Positive Feedback,Speaker,Multan
+403,4449,My order arrived three days late.,Delivery,Cooler,Islamabad
+404,1075,It overheats within minutes.,Product Defect,Headphones,Multan
+405,2078,The power button is broken.,Product Defect,Headphones,Peshawar
+406,2340,Everything works perfectly.,Positive Feedback,Keyboard,Peshawar
+407,925,The product stopped working after two days.,Product Defect,Keyboard,Karachi
+408,4974,I was charged an additional fee.,Billing,Kettle,Lahore
+409,4662,I am very satisfied with my purchase.,Positive Feedback,Webcam,Karachi
+410,419,Everything works perfectly.,Positive Feedback,Mouse,Islamabad
+411,987,I was charged an additional fee.,Billing,Blender,Multan
+412,2936,Everything works perfectly.,Positive Feedback,Earbuds,Karachi
+413,2689,The casing cracked during normal use.,Product Defect,Earbuds,Peshawar
+414,4603,It overheats within minutes.,Product Defect,Earbuds,Multan
+415,2747,Great value for money.,Positive Feedback,Kettle,Peshawar
+416,430,The parcel arrived at the wrong address.,Delivery,Headphones,Karachi
+417,829,The box was empty.,Order Fulfillment,Earbuds,Islamabad
+418,1598,Great value for money.,Positive Feedback,Kettle,Lahore
+419,552,I received a different colour.,Order Fulfillment,Air Fryer,Karachi
+420,1587,Great value for money.,Positive Feedback,Headphones,Lahore
+421,1645,The product keeps switching off.,Product Defect,Air Fryer,Karachi
+422,4672,Delivery was postponed twice.,Delivery,Fan,Karachi
+423,3051,The product stopped working after two days.,Product Defect,Lamp,Karachi
+424,2305,My order arrived three days late.,Delivery,Air Fryer,Multan
+425,414,The courier never contacted me.,Delivery,Headphones,Lahore
+426,1858,Everything works perfectly.,Positive Feedback,Speaker,Lahore
+427,1140,Everything works perfectly.,Positive Feedback,Earbuds,Peshawar
+428,1296,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Lahore
+429,3358,I am very satisfied with my purchase.,Positive Feedback,Lamp,Peshawar
+430,3938,The product keeps switching off.,Product Defect,Earbuds,Multan
+431,2425,Everything works perfectly.,Positive Feedback,Air Fryer,Peshawar
+432,2292,The power button is broken.,Product Defect,Fan,Peshawar
+433,4918,The power button is broken.,Product Defect,Headphones,Peshawar
+434,4685,I was charged an additional fee.,Billing,Headphones,Lahore
+435,1426,I would definitely purchase again.,Positive Feedback,Keyboard,Multan
+436,2219,The product stopped working after two days.,Product Defect,Speaker,Multan
+437,210,The product keeps switching off.,Product Defect,Earbuds,Lahore
+438,1131,My order arrived three days late.,Delivery,Webcam,Karachi
+439,780,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+440,4829,Great value for money.,Positive Feedback,Air Fryer,Islamabad
+441,3024,I received a different colour.,Order Fulfillment,Earbuds,Peshawar
+442,1576,I received the wrong product.,Order Fulfillment,Kettle,Multan
+443,2216,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Islamabad
+444,3678,I am very satisfied with my purchase.,Positive Feedback,Blender,Lahore
+445,1132,The box was empty.,Order Fulfillment,Kettle,Karachi
+446,1734,Everything works perfectly.,Positive Feedback,Mouse,Peshawar
+447,3670,I would definitely purchase again.,Positive Feedback,Kettle,Peshawar
+448,2754,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Multan
+449,4614,I would definitely purchase again.,Positive Feedback,Mouse,Lahore
+450,2561,The invoice amount is incorrect.,Billing,Blender,Multan
+451,80,Great value for money.,Positive Feedback,Blender,Karachi
+452,3166,Delivery was postponed twice.,Delivery,Fan,Karachi
+453,2969,I would definitely purchase again.,Positive Feedback,Earbuds,Karachi
+454,4115,I would definitely purchase again.,Positive Feedback,Webcam,Peshawar
+455,2929,The product stopped working after two days.,Product Defect,Blender,Karachi
+456,3700,Great value for money.,Positive Feedback,Speaker,Islamabad
+457,2161,Great value for money.,Positive Feedback,Kettle,Multan
+458,4862,I would definitely purchase again.,Positive Feedback,Webcam,Karachi
+459,4268,Tracking stopped updating.,Delivery,Speaker,Islamabad
+460,184,My discount was not applied.,Billing,Cooler,Karachi
+461,4962,Great value for money.,Positive Feedback,Speaker,Islamabad
+462,3539,Part of my order was missing.,Order Fulfillment,Blender,Peshawar
+463,3978,Great value for money.,Positive Feedback,Speaker,Multan
+464,2935,I am very satisfied with my purchase.,Positive Feedback,Speaker,Karachi
+465,2854,I am very satisfied with my purchase.,Positive Feedback,Lamp,Lahore
+466,3504,I would definitely purchase again.,Positive Feedback,Headphones,Karachi
+467,4715,Great value for money.,Positive Feedback,Keyboard,Karachi
+468,615,The parcel arrived at the wrong address.,Delivery,Headphones,Lahore
+469,4725,Tracking stopped updating.,Delivery,Blender,Peshawar
+470,1164,The box was empty.,Order Fulfillment,Headphones,Karachi
+471,4678,Excellent product quality.,Positive Feedback,Blender,Karachi
+472,4565,Everything works perfectly.,Positive Feedback,Headphones,Karachi
+473,92,Great value for money.,Positive Feedback,Headphones,Lahore
+474,326,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+475,3229,The parcel arrived at the wrong address.,Delivery,Earbuds,Islamabad
+476,4438,I would definitely purchase again.,Positive Feedback,Kettle,Islamabad
+477,2963,Everything works perfectly.,Positive Feedback,Headphones,Karachi
+478,4337,It overheats within minutes.,Product Defect,Headphones,Peshawar
+479,810,The casing cracked during normal use.,Product Defect,Earbuds,Peshawar
+480,796,I would definitely purchase again.,Positive Feedback,Kettle,Peshawar
+481,592,My refund is still pending.,Billing,Headphones,Islamabad
+482,4964,Everything works perfectly.,Positive Feedback,Headphones,Multan
+483,136,Tracking stopped updating.,Delivery,Headphones,Lahore
+484,169,The courier never contacted me.,Delivery,Headphones,Islamabad
+485,1322,The parcel arrived at the wrong address.,Delivery,Keyboard,Multan
+486,2211,Everything works perfectly.,Positive Feedback,Fan,Peshawar
+487,4094,I was charged an additional fee.,Billing,Headphones,Islamabad
+488,660,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Multan
+489,3040,The power button is broken.,Product Defect,Keyboard,Multan
+490,3492,My refund is still pending.,Billing,Blender,Karachi
+491,2118,I was charged an additional fee.,Billing,Cooler,Peshawar
+492,4568,The box was empty.,Order Fulfillment,Mouse,Islamabad
+493,4295,The product stopped working after two days.,Product Defect,Lamp,Peshawar
+494,4731,The product stopped working after two days.,Product Defect,Mouse,Multan
+495,10,Everything works perfectly.,Positive Feedback,Air Fryer,Multan
+496,596,The courier never contacted me.,Delivery,Headphones,Multan
+497,2027,Excellent product quality.,Positive Feedback,Speaker,Peshawar
+498,4429,The parcel arrived at the wrong address.,Delivery,Mouse,Karachi
+499,3698,Tracking stopped updating.,Delivery,Lamp,Lahore
+500,1922,Everything works perfectly.,Positive Feedback,Mouse,Karachi
+501,3225,Everything works perfectly.,Positive Feedback,Keyboard,Karachi
+502,3154,The box was empty.,Order Fulfillment,Cooler,Islamabad
+503,2428,Excellent product quality.,Positive Feedback,Keyboard,Islamabad
+504,4724,The product keeps switching off.,Product Defect,Kettle,Islamabad
+505,3547,It overheats within minutes.,Product Defect,Keyboard,Karachi
+506,3217,I would definitely purchase again.,Positive Feedback,Lamp,Karachi
+507,1663,My order arrived three days late.,Delivery,Air Fryer,Peshawar
+508,4228,An accessory was missing.,Order Fulfillment,Mouse,Lahore
+509,4813,It overheats within minutes.,Product Defect,Headphones,Islamabad
+510,347,The courier never contacted me.,Delivery,Kettle,Peshawar
+511,4793,Everything works perfectly.,Positive Feedback,Cooler,Islamabad
+512,1413,Great value for money.,Positive Feedback,Cooler,Islamabad
+513,1437,I received a different colour.,Order Fulfillment,Earbuds,Lahore
+514,3383,Excellent product quality.,Positive Feedback,Blender,Lahore
+515,2716,Excellent product quality.,Positive Feedback,Webcam,Karachi
+516,1458,Tracking stopped updating.,Delivery,Fan,Islamabad
+517,2259,The parcel arrived at the wrong address.,Delivery,Fan,Multan
+518,203,I am very satisfied with my purchase.,Positive Feedback,Lamp,Multan
+519,224,The power button is broken.,Product Defect,Cooler,Islamabad
+520,454,Everything works perfectly.,Positive Feedback,Lamp,Lahore
+521,1888,Everything works perfectly.,Positive Feedback,Keyboard,Lahore
+522,343,The courier never contacted me.,Delivery,Earbuds,Peshawar
+523,4620,Great value for money.,Positive Feedback,Keyboard,Lahore
+524,186,Excellent product quality.,Positive Feedback,Air Fryer,Peshawar
+525,1362,It overheats within minutes.,Product Defect,Air Fryer,Karachi
+526,3265,Everything works perfectly.,Positive Feedback,Air Fryer,Peshawar
+527,3594,The casing cracked during normal use.,Product Defect,Mouse,Islamabad
+528,3681,My order arrived three days late.,Delivery,Headphones,Karachi
+529,1883,Tracking stopped updating.,Delivery,Webcam,Lahore
+530,4323,Everything works perfectly.,Positive Feedback,Lamp,Multan
+531,232,The parcel arrived at the wrong address.,Delivery,Blender,Peshawar
+532,3634,Tracking stopped updating.,Delivery,Fan,Multan
+533,96,Everything works perfectly.,Positive Feedback,Cooler,Peshawar
+534,880,Excellent product quality.,Positive Feedback,Speaker,Karachi
+535,2060,I would definitely purchase again.,Positive Feedback,Speaker,Peshawar
+536,4338,Part of my order was missing.,Order Fulfillment,Earbuds,Multan
+537,3219,Delivery was postponed twice.,Delivery,Webcam,Islamabad
+538,4305,Great value for money.,Positive Feedback,Webcam,Islamabad
+539,1996,Tracking stopped updating.,Delivery,Headphones,Peshawar
+540,1653,I was charged an additional fee.,Billing,Kettle,Lahore
+541,3551,The parcel arrived at the wrong address.,Delivery,Webcam,Multan
+542,199,The casing cracked during normal use.,Product Defect,Speaker,Lahore
+543,1795,I received a different colour.,Order Fulfillment,Headphones,Islamabad
+544,479,Delivery was postponed twice.,Delivery,Webcam,Multan
+545,4581,Everything works perfectly.,Positive Feedback,Earbuds,Karachi
+546,3968,My order arrived three days late.,Delivery,Lamp,Lahore
+547,695,Great value for money.,Positive Feedback,Cooler,Peshawar
+548,4253,I am very satisfied with my purchase.,Positive Feedback,Cooler,Multan
+549,1247,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Karachi
+550,207,I would definitely purchase again.,Positive Feedback,Fan,Multan
+551,2401,Great value for money.,Positive Feedback,Mouse,Karachi
+552,3357,My order arrived three days late.,Delivery,Headphones,Multan
+553,313,Excellent product quality.,Positive Feedback,Headphones,Islamabad
+554,408,The parcel arrived at the wrong address.,Delivery,Air Fryer,Karachi
+555,3556,The power button is broken.,Product Defect,Cooler,Islamabad
+556,301,The courier never contacted me.,Delivery,Webcam,Islamabad
+557,3701,The invoice amount is incorrect.,Billing,Blender,Islamabad
+558,1498,The courier never contacted me.,Delivery,Fan,Karachi
+559,4457,Tracking stopped updating.,Delivery,Earbuds,Multan
+560,887,My order arrived three days late.,Delivery,Fan,Karachi
+561,2148,I am very satisfied with my purchase.,Positive Feedback,Fan,Multan
+562,1983,The product stopped working after two days.,Product Defect,Earbuds,Karachi
+563,409,Everything works perfectly.,Positive Feedback,Air Fryer,Islamabad
+564,3924,I was charged an additional fee.,Billing,Earbuds,Karachi
+565,243,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+566,3574,Delivery was postponed twice.,Delivery,Headphones,Lahore
+567,1224,The product stopped working after two days.,Product Defect,Headphones,Islamabad
+568,3249,I received the wrong product.,Order Fulfillment,Lamp,Multan
+569,2704,The courier never contacted me.,Delivery,Blender,Karachi
+570,513,I am very satisfied with my purchase.,Positive Feedback,Blender,Islamabad
+571,2098,I am very satisfied with my purchase.,Positive Feedback,Lamp,Islamabad
+572,611,Everything works perfectly.,Positive Feedback,Headphones,Peshawar
+573,2980,Great value for money.,Positive Feedback,Lamp,Islamabad
+574,4983,Everything works perfectly.,Positive Feedback,Speaker,Islamabad
+575,2730,I was charged twice.,Billing,Fan,Multan
+576,1059,The product stopped working after two days.,Product Defect,Mouse,Islamabad
+577,2187,Excellent product quality.,Positive Feedback,Blender,Lahore
+578,446,Excellent product quality.,Positive Feedback,Fan,Karachi
+579,2779,Excellent product quality.,Positive Feedback,Webcam,Karachi
+580,4760,I am very satisfied with my purchase.,Positive Feedback,Webcam,Multan
+581,3844,I am very satisfied with my purchase.,Positive Feedback,Fan,Islamabad
+582,742,I would definitely purchase again.,Positive Feedback,Blender,Karachi
+583,2398,I am very satisfied with my purchase.,Positive Feedback,Speaker,Islamabad
+584,822,The power button is broken.,Product Defect,Air Fryer,Peshawar
+585,3278,I was charged an additional fee.,Billing,Kettle,Lahore
+586,211,I would definitely purchase again.,Positive Feedback,Kettle,Islamabad
+587,1393,I would definitely purchase again.,Positive Feedback,Keyboard,Karachi
+588,3168,I am very satisfied with my purchase.,Positive Feedback,Speaker,Karachi
+589,352,The courier never contacted me.,Delivery,Lamp,Lahore
+590,4727,It overheats within minutes.,Product Defect,Mouse,Lahore
+591,1991,Great value for money.,Positive Feedback,Earbuds,Peshawar
+592,4252,I would definitely purchase again.,Positive Feedback,Mouse,Lahore
+593,1800,I would definitely purchase again.,Positive Feedback,Mouse,Peshawar
+594,126,Excellent product quality.,Positive Feedback,Mouse,Peshawar
+595,2682,I would definitely purchase again.,Positive Feedback,Speaker,Islamabad
+596,1215,Excellent product quality.,Positive Feedback,Kettle,Peshawar
+597,4520,Everything works perfectly.,Positive Feedback,Fan,Peshawar
+598,1206,Excellent product quality.,Positive Feedback,Keyboard,Peshawar
+599,3122,Great value for money.,Positive Feedback,Earbuds,Islamabad
+600,2035,The courier never contacted me.,Delivery,Webcam,Multan
+601,4232,The courier never contacted me.,Delivery,Air Fryer,Islamabad
+602,3735,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Lahore
+603,4991,Excellent product quality.,Positive Feedback,Kettle,Multan
+604,3099,Everything works perfectly.,Positive Feedback,Air Fryer,Multan
+605,2967,Excellent product quality.,Positive Feedback,Keyboard,Multan
+606,4742,I would definitely purchase again.,Positive Feedback,Cooler,Multan
+607,3918,Great value for money.,Positive Feedback,Keyboard,Multan
+608,4722,The product keeps switching off.,Product Defect,Air Fryer,Peshawar
+609,793,I would definitely purchase again.,Positive Feedback,Cooler,Multan
+610,1557,I would definitely purchase again.,Positive Feedback,Fan,Peshawar
+611,4823,Excellent product quality.,Positive Feedback,Speaker,Peshawar
+612,4478,The casing cracked during normal use.,Product Defect,Cooler,Lahore
+613,500,Great value for money.,Positive Feedback,Lamp,Multan
+614,3997,It overheats within minutes.,Product Defect,Earbuds,Lahore
+615,4696,The casing cracked during normal use.,Product Defect,Cooler,Peshawar
+616,694,Excellent product quality.,Positive Feedback,Earbuds,Peshawar
+617,670,Excellent product quality.,Positive Feedback,Lamp,Islamabad
+618,854,Great value for money.,Positive Feedback,Blender,Karachi
+619,1765,I would definitely purchase again.,Positive Feedback,Fan,Peshawar
+620,1150,The courier never contacted me.,Delivery,Kettle,Peshawar
+621,3408,Everything works perfectly.,Positive Feedback,Webcam,Karachi
+622,4629,The product keeps switching off.,Product Defect,Lamp,Islamabad
+623,282,Part of my order was missing.,Order Fulfillment,Kettle,Multan
+624,4245,The casing cracked during normal use.,Product Defect,Headphones,Karachi
+625,568,Great value for money.,Positive Feedback,Keyboard,Karachi
+626,1936,Excellent product quality.,Positive Feedback,Air Fryer,Multan
+627,4815,I am very satisfied with my purchase.,Positive Feedback,Fan,Multan
+628,1125,Great value for money.,Positive Feedback,Mouse,Lahore
+629,882,The courier never contacted me.,Delivery,Cooler,Multan
+630,2548,Excellent product quality.,Positive Feedback,Speaker,Karachi
+631,4625,The invoice amount is incorrect.,Billing,Air Fryer,Lahore
+632,2739,Everything works perfectly.,Positive Feedback,Cooler,Karachi
+633,2178,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+634,666,My refund is still pending.,Billing,Headphones,Multan
+635,2359,I would definitely purchase again.,Positive Feedback,Headphones,Multan
+636,4501,My discount was not applied.,Billing,Kettle,Peshawar
+637,2434,I would definitely purchase again.,Positive Feedback,Air Fryer,Karachi
+638,4619,The parcel arrived at the wrong address.,Delivery,Headphones,Multan
+639,472,I am very satisfied with my purchase.,Positive Feedback,Lamp,Karachi
+640,3790,Delivery was postponed twice.,Delivery,Mouse,Karachi
+641,549,Great value for money.,Positive Feedback,Headphones,Karachi
+642,390,I was charged an additional fee.,Billing,Earbuds,Islamabad
+643,3962,Everything works perfectly.,Positive Feedback,Speaker,Lahore
+644,1848,Tracking stopped updating.,Delivery,Fan,Lahore
+645,4393,Everything works perfectly.,Positive Feedback,Air Fryer,Multan
+646,3890,Great value for money.,Positive Feedback,Air Fryer,Islamabad
+647,3833,Excellent product quality.,Positive Feedback,Webcam,Peshawar
+648,4589,Delivery was postponed twice.,Delivery,Lamp,Islamabad
+649,1149,Delivery was postponed twice.,Delivery,Air Fryer,Lahore
+650,1308,Excellent product quality.,Positive Feedback,Blender,Peshawar
+651,3620,Delivery was postponed twice.,Delivery,Lamp,Peshawar
+652,4795,Part of my order was missing.,Order Fulfillment,Fan,Peshawar
+653,3067,I received the wrong product.,Order Fulfillment,Cooler,Peshawar
+654,1304,Great value for money.,Positive Feedback,Blender,Karachi
+655,1811,I am very satisfied with my purchase.,Positive Feedback,Kettle,Karachi
+656,753,The product keeps switching off.,Product Defect,Kettle,Peshawar
+657,1104,I would definitely purchase again.,Positive Feedback,Air Fryer,Islamabad
+658,4209,Everything works perfectly.,Positive Feedback,Keyboard,Lahore
+659,1076,Excellent product quality.,Positive Feedback,Headphones,Karachi
+660,2488,Tracking stopped updating.,Delivery,Keyboard,Karachi
+661,2971,I received a different colour.,Order Fulfillment,Lamp,Peshawar
+662,3241,Great value for money.,Positive Feedback,Lamp,Islamabad
+663,1784,My order arrived three days late.,Delivery,Headphones,Lahore
+664,395,Everything works perfectly.,Positive Feedback,Speaker,Multan
+665,4103,I am very satisfied with my purchase.,Positive Feedback,Cooler,Lahore
+666,1397,The courier never contacted me.,Delivery,Headphones,Multan
+667,1656,The invoice amount is incorrect.,Billing,Fan,Lahore
+668,4513,The power button is broken.,Product Defect,Mouse,Karachi
+669,1344,The invoice amount is incorrect.,Billing,Lamp,Karachi
+670,939,Everything works perfectly.,Positive Feedback,Earbuds,Islamabad
+671,3928,Excellent product quality.,Positive Feedback,Lamp,Multan
+672,1642,I would definitely purchase again.,Positive Feedback,Fan,Karachi
+673,3955,Great value for money.,Positive Feedback,Fan,Karachi
+674,2912,Excellent product quality.,Positive Feedback,Blender,Lahore
+675,2686,Excellent product quality.,Positive Feedback,Lamp,Peshawar
+676,3975,I was charged twice.,Billing,Lamp,Karachi
+677,2623,My refund is still pending.,Billing,Kettle,Peshawar
+678,370,Tracking stopped updating.,Delivery,Fan,Karachi
+679,2907,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+680,1878,I was charged twice.,Billing,Blender,Lahore
+681,1232,The product stopped working after two days.,Product Defect,Lamp,Islamabad
+682,3533,Great value for money.,Positive Feedback,Kettle,Lahore
+683,3336,Excellent product quality.,Positive Feedback,Air Fryer,Lahore
+684,1697,I was charged an additional fee.,Billing,Cooler,Multan
+685,2450,The power button is broken.,Product Defect,Cooler,Islamabad
+686,2979,The power button is broken.,Product Defect,Earbuds,Karachi
+687,4263,Excellent product quality.,Positive Feedback,Mouse,Lahore
+688,4688,My order arrived three days late.,Delivery,Headphones,Lahore
+689,2765,I would definitely purchase again.,Positive Feedback,Webcam,Karachi
+690,3802,It overheats within minutes.,Product Defect,Webcam,Islamabad
+691,654,I am very satisfied with my purchase.,Positive Feedback,Headphones,Karachi
+692,978,Great value for money.,Positive Feedback,Cooler,Lahore
+693,3602,Excellent product quality.,Positive Feedback,Lamp,Karachi
+694,1871,I was charged twice.,Billing,Keyboard,Multan
+695,1370,I would definitely purchase again.,Positive Feedback,Kettle,Peshawar
+696,3724,Everything works perfectly.,Positive Feedback,Kettle,Lahore
+697,1631,Great value for money.,Positive Feedback,Webcam,Karachi
+698,503,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Lahore
+699,924,Everything works perfectly.,Positive Feedback,Mouse,Peshawar
+700,1184,Everything works perfectly.,Positive Feedback,Blender,Karachi
+701,3813,I would definitely purchase again.,Positive Feedback,Mouse,Multan
+702,1481,Tracking stopped updating.,Delivery,Headphones,Peshawar
+703,16,The courier never contacted me.,Delivery,Earbuds,Peshawar
+704,2851,My order arrived three days late.,Delivery,Kettle,Islamabad
+705,3552,The casing cracked during normal use.,Product Defect,Earbuds,Islamabad
+706,3109,My order arrived three days late.,Delivery,Lamp,Islamabad
+707,1638,The casing cracked during normal use.,Product Defect,Lamp,Karachi
+708,3410,I would definitely purchase again.,Positive Feedback,Earbuds,Peshawar
+709,400,My order arrived three days late.,Delivery,Earbuds,Karachi
+710,2485,Excellent product quality.,Positive Feedback,Earbuds,Peshawar
+711,4766,I would definitely purchase again.,Positive Feedback,Blender,Multan
+712,2337,The box was empty.,Order Fulfillment,Speaker,Multan
+713,3441,The product keeps switching off.,Product Defect,Earbuds,Multan
+714,986,The product keeps switching off.,Product Defect,Earbuds,Lahore
+715,3811,I would definitely purchase again.,Positive Feedback,Lamp,Peshawar
+716,4909,Everything works perfectly.,Positive Feedback,Lamp,Karachi
+717,629,Great value for money.,Positive Feedback,Kettle,Peshawar
+718,2362,My discount was not applied.,Billing,Mouse,Peshawar
+719,1578,Great value for money.,Positive Feedback,Headphones,Lahore
+720,3177,Great value for money.,Positive Feedback,Fan,Karachi
+721,2613,Everything works perfectly.,Positive Feedback,Lamp,Karachi
+722,4289,It overheats within minutes.,Product Defect,Headphones,Lahore
+723,1930,I would definitely purchase again.,Positive Feedback,Webcam,Lahore
+724,1001,Delivery was postponed twice.,Delivery,Fan,Peshawar
+725,545,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Islamabad
+726,4199,The invoice amount is incorrect.,Billing,Blender,Lahore
+727,2252,I am very satisfied with my purchase.,Positive Feedback,Headphones,Lahore
+728,1346,I am very satisfied with my purchase.,Positive Feedback,Webcam,Peshawar
+729,4310,The product stopped working after two days.,Product Defect,Earbuds,Multan
+730,997,I would definitely purchase again.,Positive Feedback,Kettle,Multan
+731,4005,I am very satisfied with my purchase.,Positive Feedback,Webcam,Peshawar
+732,1244,Great value for money.,Positive Feedback,Speaker,Karachi
+733,3401,The courier never contacted me.,Delivery,Cooler,Karachi
+734,2818,It overheats within minutes.,Product Defect,Mouse,Karachi
+735,561,The casing cracked during normal use.,Product Defect,Keyboard,Multan
+736,437,The product keeps switching off.,Product Defect,Cooler,Multan
+737,1349,Tracking stopped updating.,Delivery,Fan,Multan
+738,1504,I received a different colour.,Order Fulfillment,Webcam,Lahore
+739,2324,I received a different colour.,Order Fulfillment,Lamp,Karachi
+740,4066,I would definitely purchase again.,Positive Feedback,Lamp,Islamabad
+741,2870,The parcel arrived at the wrong address.,Delivery,Lamp,Peshawar
+742,2961,Great value for money.,Positive Feedback,Earbuds,Karachi
+743,2962,I was charged an additional fee.,Billing,Speaker,Islamabad
+744,1829,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Lahore
+745,4004,Delivery was postponed twice.,Delivery,Blender,Lahore
+746,3836,I was charged twice.,Billing,Lamp,Karachi
+747,2202,I am very satisfied with my purchase.,Positive Feedback,Lamp,Islamabad
+748,1230,Everything works perfectly.,Positive Feedback,Earbuds,Peshawar
+749,4627,I would definitely purchase again.,Positive Feedback,Speaker,Karachi
+750,910,It overheats within minutes.,Product Defect,Mouse,Multan
+751,480,I am very satisfied with my purchase.,Positive Feedback,Headphones,Multan
+752,2869,I received the wrong product.,Order Fulfillment,Fan,Karachi
+753,1700,Excellent product quality.,Positive Feedback,Air Fryer,Karachi
+754,1096,Great value for money.,Positive Feedback,Mouse,Lahore
+755,4387,Excellent product quality.,Positive Feedback,Lamp,Multan
+756,2310,It overheats within minutes.,Product Defect,Keyboard,Peshawar
+757,1423,The product stopped working after two days.,Product Defect,Speaker,Multan
+758,2821,Delivery was postponed twice.,Delivery,Mouse,Peshawar
+759,4741,Tracking stopped updating.,Delivery,Fan,Karachi
+760,2576,I was charged an additional fee.,Billing,Blender,Peshawar
+761,1302,I would definitely purchase again.,Positive Feedback,Speaker,Lahore
+762,4869,The box was empty.,Order Fulfillment,Lamp,Lahore
+763,4933,My discount was not applied.,Billing,Kettle,Peshawar
+764,1970,My refund is still pending.,Billing,Headphones,Karachi
+765,3260,The casing cracked during normal use.,Product Defect,Earbuds,Islamabad
+766,1849,Everything works perfectly.,Positive Feedback,Fan,Karachi
+767,2301,My order arrived three days late.,Delivery,Keyboard,Multan
+768,2713,Great value for money.,Positive Feedback,Headphones,Karachi
+769,2771,The power button is broken.,Product Defect,Headphones,Islamabad
+770,3858,I would definitely purchase again.,Positive Feedback,Mouse,Multan
+771,712,I am very satisfied with my purchase.,Positive Feedback,Mouse,Lahore
+772,1102,I would definitely purchase again.,Positive Feedback,Lamp,Karachi
+773,3302,Excellent product quality.,Positive Feedback,Mouse,Multan
+774,4285,My order arrived three days late.,Delivery,Speaker,Karachi
+775,1236,Great value for money.,Positive Feedback,Earbuds,Islamabad
+776,1774,It overheats within minutes.,Product Defect,Headphones,Peshawar
+777,2591,Everything works perfectly.,Positive Feedback,Blender,Karachi
+778,3941,I was charged an additional fee.,Billing,Speaker,Karachi
+779,957,I would definitely purchase again.,Positive Feedback,Keyboard,Karachi
+780,368,Excellent product quality.,Positive Feedback,Kettle,Karachi
+781,4258,I would definitely purchase again.,Positive Feedback,Earbuds,Lahore
+782,3405,Everything works perfectly.,Positive Feedback,Fan,Peshawar
+783,1660,Excellent product quality.,Positive Feedback,Webcam,Multan
+784,4017,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Lahore
+785,250,The parcel arrived at the wrong address.,Delivery,Speaker,Karachi
+786,4584,Everything works perfectly.,Positive Feedback,Webcam,Karachi
+787,1123,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Karachi
+788,2645,I am very satisfied with my purchase.,Positive Feedback,Webcam,Peshawar
+789,2376,Everything works perfectly.,Positive Feedback,Cooler,Peshawar
+790,2775,I would definitely purchase again.,Positive Feedback,Fan,Multan
+791,4428,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Peshawar
+792,1563,The power button is broken.,Product Defect,Air Fryer,Islamabad
+793,1290,The power button is broken.,Product Defect,Mouse,Peshawar
+794,833,Great value for money.,Positive Feedback,Lamp,Peshawar
+795,575,The product stopped working after two days.,Product Defect,Lamp,Islamabad
+796,3638,Everything works perfectly.,Positive Feedback,Headphones,Peshawar
+797,36,Delivery was postponed twice.,Delivery,Cooler,Karachi
+798,3699,The product stopped working after two days.,Product Defect,Mouse,Peshawar
+799,4450,I would definitely purchase again.,Positive Feedback,Blender,Peshawar
+800,2693,The product keeps switching off.,Product Defect,Air Fryer,Peshawar
+801,3979,Great value for money.,Positive Feedback,Headphones,Islamabad
+802,2469,Everything works perfectly.,Positive Feedback,Webcam,Lahore
+803,3725,The product keeps switching off.,Product Defect,Earbuds,Karachi
+804,3849,Delivery was postponed twice.,Delivery,Blender,Karachi
+805,820,The box was empty.,Order Fulfillment,Headphones,Peshawar
+806,809,I received the wrong product.,Order Fulfillment,Blender,Multan
+807,2145,Everything works perfectly.,Positive Feedback,Webcam,Karachi
+808,4528,An accessory was missing.,Order Fulfillment,Kettle,Karachi
+809,4122,The parcel arrived at the wrong address.,Delivery,Cooler,Lahore
+810,3032,Excellent product quality.,Positive Feedback,Lamp,Karachi
+811,2321,I am very satisfied with my purchase.,Positive Feedback,Speaker,Peshawar
+812,873,I would definitely purchase again.,Positive Feedback,Fan,Lahore
+813,1031,The casing cracked during normal use.,Product Defect,Earbuds,Islamabad
+814,4110,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Lahore
+815,1607,I would definitely purchase again.,Positive Feedback,Kettle,Islamabad
+816,1559,Part of my order was missing.,Order Fulfillment,Webcam,Multan
+817,4871,The parcel arrived at the wrong address.,Delivery,Headphones,Peshawar
+818,862,Everything works perfectly.,Positive Feedback,Cooler,Karachi
+819,1637,Tracking stopped updating.,Delivery,Fan,Islamabad
+820,3914,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Lahore
+821,252,I am very satisfied with my purchase.,Positive Feedback,Webcam,Karachi
+822,4372,Great value for money.,Positive Feedback,Kettle,Karachi
+823,4953,Great value for money.,Positive Feedback,Headphones,Peshawar
+824,4108,Everything works perfectly.,Positive Feedback,Kettle,Islamabad
+825,452,Excellent product quality.,Positive Feedback,Cooler,Lahore
+826,188,Everything works perfectly.,Positive Feedback,Speaker,Multan
+827,2966,Everything works perfectly.,Positive Feedback,Cooler,Islamabad
+828,3444,Tracking stopped updating.,Delivery,Blender,Karachi
+829,3577,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+830,2481,The courier never contacted me.,Delivery,Keyboard,Karachi
+831,2343,It overheats within minutes.,Product Defect,Webcam,Karachi
+832,1585,It overheats within minutes.,Product Defect,Earbuds,Peshawar
+833,1146,Great value for money.,Positive Feedback,Kettle,Karachi
+834,1924,I would definitely purchase again.,Positive Feedback,Blender,Karachi
+835,3131,The parcel arrived at the wrong address.,Delivery,Fan,Lahore
+836,4687,Everything works perfectly.,Positive Feedback,Blender,Peshawar
+837,3433,My refund is still pending.,Billing,Speaker,Lahore
+838,2727,I am very satisfied with my purchase.,Positive Feedback,Fan,Karachi
+839,1967,Delivery was postponed twice.,Delivery,Earbuds,Multan
+840,2991,Everything works perfectly.,Positive Feedback,Kettle,Lahore
+841,748,Excellent product quality.,Positive Feedback,Kettle,Islamabad
+842,2234,Excellent product quality.,Positive Feedback,Lamp,Islamabad
+843,1792,The power button is broken.,Product Defect,Earbuds,Multan
+844,3126,Great value for money.,Positive Feedback,Headphones,Multan
+845,4248,I would definitely purchase again.,Positive Feedback,Headphones,Karachi
+846,3763,Delivery was postponed twice.,Delivery,Earbuds,Peshawar
+847,49,I would definitely purchase again.,Positive Feedback,Cooler,Islamabad
+848,625,It overheats within minutes.,Product Defect,Earbuds,Islamabad
+849,2577,I would definitely purchase again.,Positive Feedback,Headphones,Islamabad
+850,3806,Great value for money.,Positive Feedback,Air Fryer,Peshawar
+851,3965,Great value for money.,Positive Feedback,Headphones,Islamabad
+852,1666,The casing cracked during normal use.,Product Defect,Air Fryer,Peshawar
+853,3800,The casing cracked during normal use.,Product Defect,Fan,Karachi
+854,4686,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+855,2696,The product keeps switching off.,Product Defect,Cooler,Lahore
+856,4697,The product keeps switching off.,Product Defect,Webcam,Karachi
+857,279,My discount was not applied.,Billing,Mouse,Peshawar
+858,3723,The product keeps switching off.,Product Defect,Mouse,Lahore
+859,1977,I would definitely purchase again.,Positive Feedback,Webcam,Islamabad
+860,4911,Everything works perfectly.,Positive Feedback,Mouse,Karachi
+861,2703,My refund is still pending.,Billing,Kettle,Peshawar
+862,967,I was charged an additional fee.,Billing,Mouse,Multan
+863,3921,An accessory was missing.,Order Fulfillment,Fan,Peshawar
+864,4533,Great value for money.,Positive Feedback,Fan,Multan
+865,2241,Tracking stopped updating.,Delivery,Headphones,Islamabad
+866,363,Excellent product quality.,Positive Feedback,Webcam,Peshawar
+867,2724,I am very satisfied with my purchase.,Positive Feedback,Headphones,Peshawar
+868,3872,I would definitely purchase again.,Positive Feedback,Blender,Multan
+869,3006,The parcel arrived at the wrong address.,Delivery,Speaker,Multan
+870,883,Great value for money.,Positive Feedback,Lamp,Lahore
+871,2568,The product keeps switching off.,Product Defect,Speaker,Lahore
+872,1066,I am very satisfied with my purchase.,Positive Feedback,Lamp,Islamabad
+873,1516,The casing cracked during normal use.,Product Defect,Speaker,Multan
+874,3351,Delivery was postponed twice.,Delivery,Kettle,Lahore
+875,2952,Excellent product quality.,Positive Feedback,Fan,Lahore
+876,3717,I was charged twice.,Billing,Air Fryer,Peshawar
+877,2624,My order arrived three days late.,Delivery,Kettle,Islamabad
+878,688,The parcel arrived at the wrong address.,Delivery,Earbuds,Lahore
+879,4014,Tracking stopped updating.,Delivery,Webcam,Karachi
+880,3114,Excellent product quality.,Positive Feedback,Blender,Multan
+881,2925,My refund is still pending.,Billing,Mouse,Lahore
+882,3532,Everything works perfectly.,Positive Feedback,Air Fryer,Peshawar
+883,366,Everything works perfectly.,Positive Feedback,Blender,Multan
+884,1726,Excellent product quality.,Positive Feedback,Kettle,Islamabad
+885,584,The casing cracked during normal use.,Product Defect,Headphones,Islamabad
+886,4106,Excellent product quality.,Positive Feedback,Fan,Lahore
+887,112,The parcel arrived at the wrong address.,Delivery,Cooler,Multan
+888,3535,Excellent product quality.,Positive Feedback,Fan,Multan
+889,4645,Everything works perfectly.,Positive Feedback,Lamp,Peshawar
+890,1389,Great value for money.,Positive Feedback,Cooler,Karachi
+891,2578,I would definitely purchase again.,Positive Feedback,Webcam,Karachi
+892,2701,The parcel arrived at the wrong address.,Delivery,Webcam,Multan
+893,3309,Excellent product quality.,Positive Feedback,Headphones,Peshawar
+894,2083,My discount was not applied.,Billing,Cooler,Islamabad
+895,3077,The product stopped working after two days.,Product Defect,Headphones,Karachi
+896,1619,Part of my order was missing.,Order Fulfillment,Fan,Peshawar
+897,2387,Everything works perfectly.,Positive Feedback,Fan,Islamabad
+898,728,I am very satisfied with my purchase.,Positive Feedback,Cooler,Peshawar
+899,550,The power button is broken.,Product Defect,Earbuds,Peshawar
+900,4485,I would definitely purchase again.,Positive Feedback,Speaker,Lahore
+901,393,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+902,4811,The courier never contacted me.,Delivery,Earbuds,Peshawar
+903,2965,Everything works perfectly.,Positive Feedback,Keyboard,Lahore
+904,2099,It overheats within minutes.,Product Defect,Kettle,Karachi
+905,4989,The power button is broken.,Product Defect,Air Fryer,Multan
+906,556,The parcel arrived at the wrong address.,Delivery,Earbuds,Islamabad
+907,4275,I would definitely purchase again.,Positive Feedback,Headphones,Karachi
+908,889,I am very satisfied with my purchase.,Positive Feedback,Kettle,Islamabad
+909,3291,Great value for money.,Positive Feedback,Cooler,Islamabad
+910,2941,Everything works perfectly.,Positive Feedback,Blender,Karachi
+911,4683,Tracking stopped updating.,Delivery,Lamp,Multan
+912,4656,My discount was not applied.,Billing,Mouse,Islamabad
+913,2648,I am very satisfied with my purchase.,Positive Feedback,Kettle,Lahore
+914,1386,Everything works perfectly.,Positive Feedback,Air Fryer,Multan
+915,673,Excellent product quality.,Positive Feedback,Lamp,Lahore
+916,2456,Tracking stopped updating.,Delivery,Speaker,Multan
+917,1333,I was charged an additional fee.,Billing,Air Fryer,Multan
+918,4587,Delivery was postponed twice.,Delivery,Mouse,Lahore
+919,4692,I am very satisfied with my purchase.,Positive Feedback,Headphones,Islamabad
+920,4250,I am very satisfied with my purchase.,Positive Feedback,Fan,Karachi
+921,3753,Everything works perfectly.,Positive Feedback,Lamp,Peshawar
+922,2072,The parcel arrived at the wrong address.,Delivery,Cooler,Peshawar
+923,113,The box was empty.,Order Fulfillment,Blender,Islamabad
+924,14,Part of my order was missing.,Order Fulfillment,Kettle,Islamabad
+925,2249,I would definitely purchase again.,Positive Feedback,Speaker,Multan
+926,3521,I received the wrong product.,Order Fulfillment,Lamp,Islamabad
+927,4447,The parcel arrived at the wrong address.,Delivery,Lamp,Multan
+928,1740,I was charged an additional fee.,Billing,Fan,Karachi
+929,192,Great value for money.,Positive Feedback,Keyboard,Islamabad
+930,3771,Everything works perfectly.,Positive Feedback,Lamp,Karachi
+931,4145,I would definitely purchase again.,Positive Feedback,Speaker,Peshawar
+932,4853,My refund is still pending.,Billing,Kettle,Islamabad
+933,1758,I am very satisfied with my purchase.,Positive Feedback,Lamp,Multan
+934,2876,Everything works perfectly.,Positive Feedback,Kettle,Peshawar
+935,4312,The product keeps switching off.,Product Defect,Webcam,Peshawar
+936,238,Delivery was postponed twice.,Delivery,Earbuds,Lahore
+937,1265,The product keeps switching off.,Product Defect,Mouse,Peshawar
+938,3331,I received a different colour.,Order Fulfillment,Cooler,Lahore
+939,2023,Great value for money.,Positive Feedback,Cooler,Islamabad
+940,1459,Great value for money.,Positive Feedback,Fan,Islamabad
+941,764,I would definitely purchase again.,Positive Feedback,Headphones,Islamabad
+942,628,Everything works perfectly.,Positive Feedback,Lamp,Lahore
+943,2778,The box was empty.,Order Fulfillment,Fan,Karachi
+944,2710,Great value for money.,Positive Feedback,Blender,Multan
+945,1855,Excellent product quality.,Positive Feedback,Blender,Lahore
+946,1155,My refund is still pending.,Billing,Webcam,Islamabad
+947,1170,The product keeps switching off.,Product Defect,Air Fryer,Peshawar
+948,4855,Great value for money.,Positive Feedback,Fan,Multan
+949,2632,I am very satisfied with my purchase.,Positive Feedback,Cooler,Karachi
+950,1090,It overheats within minutes.,Product Defect,Speaker,Peshawar
+951,2683,The product keeps switching off.,Product Defect,Kettle,Peshawar
+952,3581,The product stopped working after two days.,Product Defect,Keyboard,Islamabad
+953,3364,Great value for money.,Positive Feedback,Air Fryer,Peshawar
+954,1284,I would definitely purchase again.,Positive Feedback,Headphones,Peshawar
+955,2152,Great value for money.,Positive Feedback,Keyboard,Lahore
+956,4362,I would definitely purchase again.,Positive Feedback,Webcam,Lahore
+957,4864,The product stopped working after two days.,Product Defect,Mouse,Multan
+958,686,It overheats within minutes.,Product Defect,Lamp,Lahore
+959,638,I was charged twice.,Billing,Kettle,Peshawar
+960,2356,Everything works perfectly.,Positive Feedback,Webcam,Peshawar
+961,719,Great value for money.,Positive Feedback,Speaker,Multan
+962,4341,The power button is broken.,Product Defect,Mouse,Karachi
+963,174,The casing cracked during normal use.,Product Defect,Cooler,Lahore
+964,913,I received a different colour.,Order Fulfillment,Lamp,Islamabad
+965,977,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Karachi
+966,4607,Excellent product quality.,Positive Feedback,Cooler,Islamabad
+967,4521,The casing cracked during normal use.,Product Defect,Kettle,Peshawar
+968,2432,Part of my order was missing.,Order Fulfillment,Webcam,Peshawar
+969,3081,Tracking stopped updating.,Delivery,Cooler,Lahore
+970,1918,Excellent product quality.,Positive Feedback,Blender,Lahore
+971,897,Everything works perfectly.,Positive Feedback,Cooler,Multan
+972,2879,It overheats within minutes.,Product Defect,Blender,Lahore
+973,1281,My order arrived three days late.,Delivery,Mouse,Peshawar
+974,2136,Everything works perfectly.,Positive Feedback,Webcam,Peshawar
+975,328,It overheats within minutes.,Product Defect,Fan,Lahore
+976,1135,Great value for money.,Positive Feedback,Mouse,Lahore
+977,107,The courier never contacted me.,Delivery,Speaker,Islamabad
+978,4024,Part of my order was missing.,Order Fulfillment,Webcam,Peshawar
+979,1586,The casing cracked during normal use.,Product Defect,Mouse,Peshawar
+980,5000,I would definitely purchase again.,Positive Feedback,Air Fryer,Lahore
+981,266,An accessory was missing.,Order Fulfillment,Headphones,Lahore
+982,1475,Everything works perfectly.,Positive Feedback,Lamp,Karachi
+983,3041,Everything works perfectly.,Positive Feedback,Keyboard,Multan
+984,1825,The product keeps switching off.,Product Defect,Mouse,Lahore
+985,2937,Excellent product quality.,Positive Feedback,Blender,Multan
+986,3881,The power button is broken.,Product Defect,Webcam,Islamabad
+987,1352,I am very satisfied with my purchase.,Positive Feedback,Webcam,Lahore
+988,2423,I would definitely purchase again.,Positive Feedback,Kettle,Karachi
+989,392,Great value for money.,Positive Feedback,Blender,Karachi
+990,837,The parcel arrived at the wrong address.,Delivery,Blender,Islamabad
+991,3059,My order arrived three days late.,Delivery,Blender,Lahore
+992,323,I would definitely purchase again.,Positive Feedback,Blender,Islamabad
+993,1142,I was charged twice.,Billing,Blender,Multan
+994,2052,My order arrived three days late.,Delivery,Blender,Lahore
+995,2581,Delivery was postponed twice.,Delivery,Earbuds,Lahore
+996,3951,The product keeps switching off.,Product Defect,Earbuds,Islamabad
+997,517,Excellent product quality.,Positive Feedback,Webcam,Lahore
+998,4708,I would definitely purchase again.,Positive Feedback,Headphones,Multan
+999,3550,My discount was not applied.,Billing,Lamp,Multan
+1000,4381,I was charged an additional fee.,Billing,Speaker,Islamabad
+1001,1928,The product keeps switching off.,Product Defect,Headphones,Karachi
+1002,1731,Everything works perfectly.,Positive Feedback,Mouse,Karachi
+1003,1652,The power button is broken.,Product Defect,Speaker,Peshawar
+1004,33,Excellent product quality.,Positive Feedback,Fan,Karachi
+1005,3808,The box was empty.,Order Fulfillment,Blender,Karachi
+1006,3967,It overheats within minutes.,Product Defect,Air Fryer,Peshawar
+1007,4608,Great value for money.,Positive Feedback,Keyboard,Karachi
+1008,59,The product keeps switching off.,Product Defect,Headphones,Lahore
+1009,965,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Multan
+1010,1402,Excellent product quality.,Positive Feedback,Fan,Islamabad
+1011,195,Great value for money.,Positive Feedback,Earbuds,Lahore
+1012,4695,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Lahore
+1013,970,An accessory was missing.,Order Fulfillment,Blender,Peshawar
+1014,2547,Excellent product quality.,Positive Feedback,Keyboard,Karachi
+1015,2019,I would definitely purchase again.,Positive Feedback,Speaker,Peshawar
+1016,4882,Everything works perfectly.,Positive Feedback,Blender,Peshawar
+1017,3930,Excellent product quality.,Positive Feedback,Fan,Lahore
+1018,1429,I would definitely purchase again.,Positive Feedback,Fan,Lahore
+1019,4348,Excellent product quality.,Positive Feedback,Lamp,Karachi
+1020,2817,I would definitely purchase again.,Positive Feedback,Blender,Karachi
+1021,84,The product keeps switching off.,Product Defect,Webcam,Peshawar
+1022,495,I am very satisfied with my purchase.,Positive Feedback,Headphones,Multan
+1023,4474,An accessory was missing.,Order Fulfillment,Earbuds,Peshawar
+1024,3389,The product keeps switching off.,Product Defect,Speaker,Lahore
+1025,4009,The casing cracked during normal use.,Product Defect,Kettle,Islamabad
+1026,4360,I would definitely purchase again.,Positive Feedback,Blender,Islamabad
+1027,34,Excellent product quality.,Positive Feedback,Headphones,Peshawar
+1028,4079,I am very satisfied with my purchase.,Positive Feedback,Air Fryer,Islamabad
+1029,3873,I am very satisfied with my purchase.,Positive Feedback,Headphones,Peshawar
+1030,483,I would definitely purchase again.,Positive Feedback,Air Fryer,Lahore
+1031,1002,Great value for money.,Positive Feedback,Mouse,Peshawar
+1032,4622,I would definitely purchase again.,Positive Feedback,Headphones,Islamabad
+1033,4477,Excellent product quality.,Positive Feedback,Blender,Peshawar
+1034,1933,Excellent product quality.,Positive Feedback,Keyboard,Islamabad
+1035,1216,Everything works perfectly.,Positive Feedback,Cooler,Multan
+1036,993,Great value for money.,Positive Feedback,Kettle,Lahore
+1037,2862,My order arrived three days late.,Delivery,Speaker,Islamabad
+1038,3473,Great value for money.,Positive Feedback,Earbuds,Peshawar
+1039,2930,My order arrived three days late.,Delivery,Headphones,Karachi
+1040,202,I would definitely purchase again.,Positive Feedback,Speaker,Karachi
+1041,1535,The casing cracked during normal use.,Product Defect,Earbuds,Peshawar
+1042,3308,Great value for money.,Positive Feedback,Kettle,Karachi
+1043,359,It overheats within minutes.,Product Defect,Earbuds,Lahore
+1044,2071,I am very satisfied with my purchase.,Positive Feedback,Cooler,Karachi
+1045,1760,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Peshawar
+1046,2513,It overheats within minutes.,Product Defect,Webcam,Multan
+1047,4585,Everything works perfectly.,Positive Feedback,Fan,Lahore
+1048,1583,Great value for money.,Positive Feedback,Speaker,Multan
+1049,50,Excellent product quality.,Positive Feedback,Webcam,Lahore
+1050,4875,Great value for money.,Positive Feedback,Earbuds,Multan
+1051,1390,Everything works perfectly.,Positive Feedback,Blender,Lahore
+1052,3232,The product stopped working after two days.,Product Defect,Blender,Lahore
+1053,2112,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+1054,881,Delivery was postponed twice.,Delivery,Mouse,Lahore
+1055,2194,I would definitely purchase again.,Positive Feedback,Keyboard,Karachi
+1056,1183,The product keeps switching off.,Product Defect,Headphones,Multan
+1057,1989,Great value for money.,Positive Feedback,Kettle,Karachi
+1058,284,The product stopped working after two days.,Product Defect,Speaker,Lahore
+1059,3189,Part of my order was missing.,Order Fulfillment,Headphones,Lahore
+1060,1958,I was charged an additional fee.,Billing,Webcam,Karachi
+1061,716,Great value for money.,Positive Feedback,Headphones,Karachi
+1062,3948,Great value for money.,Positive Feedback,Cooler,Islamabad
+1063,1309,I would definitely purchase again.,Positive Feedback,Headphones,Islamabad
+1064,4899,I would definitely purchase again.,Positive Feedback,Mouse,Lahore
+1065,3421,I would definitely purchase again.,Positive Feedback,Mouse,Karachi
+1066,2670,The power button is broken.,Product Defect,Keyboard,Lahore
+1067,2232,Excellent product quality.,Positive Feedback,Mouse,Islamabad
+1068,1307,Great value for money.,Positive Feedback,Kettle,Multan
+1069,2041,The box was empty.,Order Fulfillment,Blender,Peshawar
+1070,3255,The casing cracked during normal use.,Product Defect,Earbuds,Islamabad
+1071,293,Excellent product quality.,Positive Feedback,Speaker,Lahore
+1072,3323,Tracking stopped updating.,Delivery,Fan,Karachi
+1073,65,My order arrived three days late.,Delivery,Speaker,Lahore
+1074,2751,I would definitely purchase again.,Positive Feedback,Earbuds,Islamabad
+1075,1521,I would definitely purchase again.,Positive Feedback,Fan,Multan
+1076,1364,An accessory was missing.,Order Fulfillment,Kettle,Karachi
+1077,1330,The casing cracked during normal use.,Product Defect,Blender,Multan
+1078,4702,I am very satisfied with my purchase.,Positive Feedback,Speaker,Islamabad
+1079,1932,Great value for money.,Positive Feedback,Fan,Islamabad
+1080,755,Everything works perfectly.,Positive Feedback,Fan,Peshawar
+1081,2605,I was charged twice.,Billing,Kettle,Lahore
+1082,2043,Excellent product quality.,Positive Feedback,Blender,Peshawar
+1083,2603,Part of my order was missing.,Order Fulfillment,Blender,Lahore
+1084,320,Tracking stopped updating.,Delivery,Earbuds,Karachi
+1085,3352,The product stopped working after two days.,Product Defect,Air Fryer,Multan
+1086,2789,Everything works perfectly.,Positive Feedback,Cooler,Lahore
+1087,2738,The power button is broken.,Product Defect,Earbuds,Multan
+1088,1318,The courier never contacted me.,Delivery,Webcam,Lahore
+1089,1234,I would definitely purchase again.,Positive Feedback,Cooler,Karachi
+1090,1593,I was charged twice.,Billing,Blender,Karachi
+1091,812,Great value for money.,Positive Feedback,Kettle,Peshawar
+1092,1327,Tracking stopped updating.,Delivery,Fan,Lahore
+1093,4092,My order arrived three days late.,Delivery,Headphones,Lahore
+1094,2091,I would definitely purchase again.,Positive Feedback,Keyboard,Islamabad
+1095,2535,My order arrived three days late.,Delivery,Air Fryer,Karachi
+1096,4267,Everything works perfectly.,Positive Feedback,Speaker,Islamabad
+1097,1180,I am very satisfied with my purchase.,Positive Feedback,Earbuds,Multan
+1098,1937,Excellent product quality.,Positive Feedback,Air Fryer,Islamabad
+1099,1283,I was charged twice.,Billing,Kettle,Peshawar
+1100,1938,Excellent product quality.,Positive Feedback,Air Fryer,Lahore
+1101,1492,Excellent product quality.,Positive Feedback,Kettle,Multan
+1102,2813,Great value for money.,Positive Feedback,Air Fryer,Karachi
+1103,3560,The invoice amount is incorrect.,Billing,Kettle,Lahore
+1104,3069,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Peshawar
+1105,553,Great value for money.,Positive Feedback,Kettle,Lahore
+1106,4152,I received a different colour.,Order Fulfillment,Headphones,Peshawar
+1107,4196,I am very satisfied with my purchase.,Positive Feedback,Keyboard,Lahore
+1108,2334,I would definitely purchase again.,Positive Feedback,Keyboard,Lahore
+1109,2016,I am very satisfied with my purchase.,Positive Feedback,Speaker,Multan
+1110,2472,It overheats within minutes.,Product Defect,Lamp,Lahore
+1111,3887,Great value for money.,Positive Feedback,Keyboard,Lahore
+1112,1127,The product stopped working after two days.,Product Defect,Blender,Islamabad
+1113,2545,I received the wrong product.,Order Fulfillment,Blender,Karachi
+1114,4884,Everything works perfectly.,Positive Feedback,Fan,Multan
+1115,1503,The courier never contacted me.,Delivery,Air Fryer,Lahore
+1116,4019,I am very satisfied with my purchase.,Positive Feedback,Cooler,Karachi
+1117,736,The box was empty.,Order Fulfillment,Keyboard,Multan
+1118,3565,I would definitely purchase again.,Positive Feedback,Air Fryer,Karachi
+1119,4830,I was charged twice.,Billing,Webcam,Karachi
+1120,1122,I am very satisfied with my purchase.,Positive Feedback,Speaker,Karachi
+1121,3197,Great value for money.,Positive Feedback,Cooler,Lahore
+1122,2090,Everything works perfectly.,Positive Feedback,Air Fryer,Karachi
+1123,3840,I would definitely purchase again.,Positive Feedback,Earbuds,Karachi
+1124,2162,Excellent product quality.,Positive Feedback,Cooler,Peshawar
+1125,2040,The invoice amount is incorrect.,Billing,Fan,Islamabad
+1126,272,I am very satisfied with my purchase.,Positive Feedback,Mouse,Lahore
+1127,296,The parcel arrived at the wrong address.,Delivery,Lamp,Peshawar
+1128,1231,Delivery was postponed twice.,Delivery,Webcam,Multan
+1129,72,I would definitely purchase again.,Positive Feedback,Fan,Lahore
+1130,3646,The invoice amount is incorrect.,Billing,Fan,Islamabad
+1131,1732,The casing cracked during normal use.,Product Defect,Fan,Lahore
+1132,2524,Excellent product quality.,Positive Feedback,Blender,Multan
+1133,2741,Great value for money.,Positive Feedback,Headphones,Peshawar
+1134,4383,Tracking stopped updating.,Delivery,Earbuds,Lahore
+1135,4713,Great value for money.,Positive Feedback,Headphones,Multan
+1136,1895,Excellent product quality.,Positive Feedback,Lamp,Peshawar
+1137,1569,Great value for money.,Positive Feedback,Mouse,Karachi
+1138,1277,I would definitely purchase again.,Positive Feedback,Earbuds,Karachi
+1139,116,Great value for money.,Positive Feedback,Lamp,Lahore
+1140,4224,The invoice amount is incorrect.,Billing,Mouse,Karachi
+1141,4084,Tracking stopped updating.,Delivery,Fan,Karachi
+1142,564,Delivery was postponed twice.,Delivery,Lamp,Islamabad
+1143,3658,Great value for money.,Positive Feedback,Lamp,Lahore
+1144,4927,The invoice amount is incorrect.,Billing,Headphones,Peshawar
+1145,2183,I am very satisfied with my purchase.,Positive Feedback,Webcam,Peshawar
+1146,949,The box was empty.,Order Fulfillment,Speaker,Multan
+1147,4332,Excellent product quality.,Positive Feedback,Keyboard,Lahore
+1148,998,I would definitely purchase again.,Positive Feedback,Headphones,Karachi
+1149,1640,I am very satisfied with my purchase.,Positive Feedback,Cooler,Multan
+1150,917,Everything works perfectly.,Positive Feedback,Keyboard,Islamabad
+1151,398,The box was empty.,Order Fulfillment,Cooler,Islamabad
+1152,4417,My discount was not applied.,Billing,Speaker,Lahore
+1153,334,Everything works perfectly.,Positive Feedback,Speaker,Lahore
+1154,1106,The casing cracked during normal use.,Product Defect,Earbuds,Multan
+1155,2709,Great value for money.,Positive Feedback,Headphones,Multan
+1156,4631,I was charged twice.,Billing,Cooler,Islamabad
+1157,1452,The parcel arrived at the wrong address.,Delivery,Keyboard,Karachi
+1158,839,Great value for money.,Positive Feedback,Speaker,Karachi
+1159,1427,I am very satisfied with my purchase.,Positive Feedback,Blender,Islamabad
+1160,1581,Everything works perfectly.,Positive Feedback,Cooler,Lahore
+1161,3946,Excellent product quality.,Positive Feedback,Mouse,Multan
+1162,4647,Great value for money.,Positive Feedback,Cooler,Peshawar
+1163,1804,Great value for money.,Positive Feedback,Kettle,Peshawar
+1164,3608,The box was empty.,Order Fulfillment,Earbuds,Multan
+1165,4226,Great value for money.,Positive Feedback,Mouse,Karachi
+1166,1887,Everything works perfectly.,Positive Feedback,Blender,Karachi
+1167,3036,Great value for money.,Positive Feedback,Headphones,Lahore
+1168,2621,Excellent product quality.,Positive Feedback,Fan,Peshawar
+1169,3256,An accessory was missing.,Order Fulfillment,Fan,Peshawar
+1170,121,The casing cracked during normal use.,Product Defect,Cooler,Multan
+1171,1973,My discount was not applied.,Billing,Webcam,Islamabad
+1172,3128,Everything works perfectly.,Positive Feedback,Mouse,Peshawar
+1173,67,Tracking stopped updating.,Delivery,Webcam,Multan
+1174,88,My refund is still pending.,Billing,Fan,Lahore
+1175,4172,I was charged twice.,Billing,Fan,Peshawar
+1176,410,Everything works perfectly.,Positive Feedback,Cooler,Multan
+1177,1634,The box was empty.,Order Fulfillment,Keyboard,Multan
+1178,864,Excellent product quality.,Positive Feedback,Cooler,Karachi
+1179,1606,I received the wrong product.,Order Fulfillment,Cooler,Peshawar
+1180,4030,I am very satisfied with my purchase.,Positive Feedback,Speaker,Multan
+1181,1601,Everything works perfectly.,Positive Feedback,Fan,Lahore
+1182,4946,An accessory was missing.,Order Fulfillment,Mouse,Islamabad
+1183,3215,Great value for money.,Positive Feedback,Earbuds,Karachi
+1184,1310,Excellent product quality.,Positive Feedback,Mouse,Peshawar
+1185,3961,I am very satisfied with my purchase.,Positive Feedback,Fan,Karachi
+1186,2633,The product keeps switching off.,Product Defect,Kettle,Multan
+1187,2056,Excellent product quality.,Positive Feedback,Kettle,Karachi
+1188,3314,Tracking stopped updating.,Delivery,Keyboard,Karachi
+1189,1000,Great value for money.,Positive Feedback,Webcam,Multan
+1190,138,Great value for money.,Positive Feedback,Webcam,Peshawar
+1191,1479,I was charged an additional fee.,Billing,Kettle,Karachi
+1192,3133,Great value for money.,Positive Feedback,Keyboard,Lahore
+1193,3170,I am very satisfied with my purchase.,Positive Feedback,Cooler,Karachi
+1194,1299,Everything works perfectly.,Positive Feedback,Lamp,Lahore
+1195,3159,I am very satisfied with my purchase.,Positive Feedback,Cooler,Peshawar
+1196,2011,The product keeps switching off.,Product Defect,Speaker,Peshawar
+1197,490,Everything works perfectly.,Positive Feedback,Earbuds,Karachi
+1198,1945,I received the wrong product.,Order Fulfillment,Keyboard,Multan
+1199,3191,I would definitely purchase again.,Positive Feedback,Air Fryer,Peshawar
+1200,3906,I was charged twice.,Billing,Keyboard,Peshawar
