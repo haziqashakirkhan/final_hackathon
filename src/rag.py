@@ -35,9 +35,30 @@ def collection():
     return col
 
 def retrieve(question, k=5):
-    res = collection().query(query_texts=[question], n_results=k)
-    return [{"source": i, "text": d, "distance": s}
-            for i, d, s in zip(res["ids"][0], res["documents"][0], res["distances"][0])]
+    try:
+        res = collection().query(query_texts=[question], n_results=k)
+        return [{"source": i, "text": d, "distance": s}
+                for i, d, s in zip(res["ids"][0], res["documents"][0], res["distances"][0])]
+    except Exception as exc:
+        # Serverless hosts may block or time out while Chroma initializes its
+        # default embedding model. Keep policy questions answerable from the
+        # bundled files when vector retrieval is unavailable.
+        print(f"Vector retrieval unavailable; using keyword search: {exc}")
+        ignored = {"a", "an", "and", "are", "as", "at", "be", "can", "for", "from",
+                   "how", "i", "in", "is", "it", "of", "on", "or", "the", "to", "what",
+                   "when", "where", "which", "who", "why", "with"}
+        terms = {word for word in re.findall(r"[a-z0-9]+", question.lower())
+                 if word not in ignored and len(word) > 1}
+        ranked = []
+        for chunk in load_chunks():
+            text = f"{chunk['title']}: {chunk['text']}"
+            words = set(re.findall(r"[a-z0-9]+", text.lower()))
+            matches = sum(any(word == candidate or candidate.rstrip("s") == word.rstrip("s")
+                              for candidate in words) for word in terms)
+            similarity = matches / max(len(terms), 1)
+            ranked.append({"source": chunk["id"], "text": text,
+                           "distance": 1.0 - similarity})
+        return sorted(ranked, key=lambda hit: hit["distance"])[:k]
 
 def answer(question):
     hits = [h for h in retrieve(question) if h["distance"] <= MAX_DISTANCE]
