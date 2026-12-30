@@ -3,28 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Retail desk</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#20212a">
+  <title>Retail Intelligence Desk</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <header>
-    <h1>Ask your shop floor</h1>
-    <p>Sales, complaints and company policy for January to June 2026.</p>
-    <form id="form">
-      <input id="question" aria-label="Your question" placeholder="Can a customer replace defective earbuds after five days?" required minlength="3" maxlength="500">
-      <button>Ask</button>
+  <nav class="topbar"><div class="brand"><i aria-hidden="true"></i><span>Retail Intelligence System</span></div><span class="period">Pakistan / Jan—Jun 2026</span></nav>
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Store operations / live desk</div>
+      <h1>Know your<br>shop floor<span class="period-dot">.</span></h1>
+      <p>Sales, customer complaints, and company policy. One sharp view for better decisions.</p>
+    </div>
+    <form id="form" class="askbox">
+      <label class="ask-label" for="question"><span>Ask the intelligence desk</span><span>01 / Query</span></label>
+      <input id="question" aria-label="Your question" placeholder="Which product generated the highest revenue?" required minlength="3" maxlength="500">
+      <div class="ask-actions"><small>Ask about sales, reviews, or policy ↗</small><button type="submit">Ask <span aria-hidden="true">→</span></button></div>
+      <div id="examples" aria-label="Suggested questions"></div>
     </form>
-    <div id="examples"></div>
   </header>
   <main>
-    <section id="answer" aria-live="polite" hidden>
-      <ol id="route"></ol>
+    <section id="answer" class="answer" aria-live="polite" hidden>
+      <aside><b>Agent<br>response</b><ol id="route"></ol></aside>
       <div id="findings"></div>
     </section>
-    <dl id="totals"></dl>
-    <div id="charts"></div>
+    <section class="dashboard" aria-label="Retail performance dashboard">
+      <dl id="totals"></dl>
+      <div class="section-head"><h2>Performance data</h2><span>Dashboard / 04 signals</span></div>
+      <div id="charts"></div>
+    </section>
   </main>
+  <footer><span>Retail intelligence / operations</span><span>Sales · Reviews · Policy</span></footer>
   <script src="/static/app.js"></script>
 </body>
 </html>
